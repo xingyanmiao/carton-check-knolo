@@ -1,0 +1,112 @@
+[
+  {
+    "name": "narrow",
+    "need": 241,
+    "cap": 264,
+    "amber": "skip",
+    "status": "PICK",
+    "winners": [
+      "P"
+    ],
+    "confirmedBestFen": 57000,
+    "ask": []
+  },
+  {
+    "name": "one-short",
+    "need": 241,
+    "cap": 287,
+    "amber": "skip",
+    "status": "PICK",
+    "winners": [
+      "P"
+    ],
+    "confirmedBestFen": 57000,
+    "ask": []
+  },
+  {
+    "name": "room",
+    "need": 241,
+    "cap": 288,
+    "amber": "skip",
+    "status": "PICK",
+    "winners": [
+      "J"
+    ],
+    "confirmedBestFen": 56400,
+    "ask": []
+  },
+  {
+    "name": "pending",
+    "need": 241,
+    "cap": 288,
+    "amber": null,
+    "status": "ASK",
+    "winners": [],
+    "confirmedBestFen": 56400,
+    "ask": [
+      {
+        "id": "A",
+        "breakEven": 2320
+      }
+    ]
+  },
+  {
+    "name": "below",
+    "need": 241,
+    "cap": 288,
+    "amber": 2319,
+    "status": "PICK",
+    "winners": [
+      "A"
+    ],
+    "confirmedBestFen": 56399,
+    "ask": []
+  },
+  {
+    "name": "match",
+    "need": 241,
+    "cap": 288,
+    "amber": 2320,
+    "status": "TIE",
+    "winners": [
+      "A",
+      "J"
+    ],
+    "confirmedBestFen": 56400,
+    "ask": []
+  },
+  {
+    "name": "above",
+    "need": 241,
+    "cap": 288,
+    "amber": 2321,
+    "status": "PICK",
+    "winners": [
+      "J"
+    ],
+    "confirmedBestFen": 56400,
+    "ask": []
+  },
+  {
+    "name": "no-fit",
+    "need": 241,
+    "cap": 249,
+    "amber": null,
+    "status": "NO_FIT",
+    "winners": [],
+    "confirmedBestFen": null,
+    "ask": []
+  },
+  {
+    "name": "no-need-to-ask",
+    "need": 281,
+    "cap": 300,
+    "amber": null,
+    "status": "PICK",
+    "winners": [
+      "J"
+    ],
+    "confirmedBestFen": 56400,
+    "ask": []
+  }
+]

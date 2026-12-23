@@ -1,0 +1,130 @@
+[
+  {
+    "key": "J-en",
+    "query": "Jade outer cartons",
+    "objectId": "sha256-a56c3ebd3609e4e5fb892199358985c1e575cb6a8cc0580d59abde00611ddaf6",
+    "supportsCard": true,
+    "terms": 3,
+    "hits": 1
+  },
+  {
+    "key": "J-zh",
+    "query": "\"翡翠\" \"外箱\"",
+    "objectId": "sha256-a56c3ebd3609e4e5fb892199358985c1e575cb6a8cc0580d59abde00611ddaf6",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "P-en",
+    "query": "Pine setup charge",
+    "objectId": "sha256-b48e956f3198d9822ad0e1f45acadef5976acbaa70ed8dd3aa7805a5e57efb2f",
+    "supportsCard": true,
+    "terms": 3,
+    "hits": 1
+  },
+  {
+    "key": "P-zh",
+    "query": "\"青松\" \"开版费\"",
+    "objectId": "sha256-b48e956f3198d9822ad0e1f45acadef5976acbaa70ed8dd3aa7805a5e57efb2f",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "A-en",
+    "query": "Amber delivery pending",
+    "objectId": "sha256-a450e1c12c4e2acc118632d1ade6d9126a25867443bc446160ec52a9193f9ec8",
+    "supportsCard": true,
+    "terms": 3,
+    "hits": 1
+  },
+  {
+    "key": "A-zh",
+    "query": "\"琥珀\" \"运费待定\"",
+    "objectId": "sha256-a450e1c12c4e2acc118632d1ade6d9126a25867443bc446160ec52a9193f9ec8",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "U-en",
+    "query": "inner trays per carton",
+    "objectId": "sha256-9ab0dec54b8746fcfb2ae543c956631685dd1e541e0c110ae87684c7643deec4",
+    "supportsCard": true,
+    "terms": 4,
+    "hits": 1
+  },
+  {
+    "key": "U-zh",
+    "query": "\"内包装\" \"计价单位\"",
+    "objectId": "sha256-9ab0dec54b8746fcfb2ae543c956631685dd1e541e0c110ae87684c7643deec4",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "B-en",
+    "query": "storage ceiling minimum order",
+    "objectId": "sha256-8cbdcaf999f60e94676329e79a8909a567d2bb6ba7d8be913fffcc72c09ed5b7",
+    "supportsCard": true,
+    "terms": 4,
+    "hits": 1
+  },
+  {
+    "key": "B-zh",
+    "query": "\"仓位上限\" \"整箱起订\"",
+    "objectId": "sha256-8cbdcaf999f60e94676329e79a8909a567d2bb6ba7d8be913fffcc72c09ed5b7",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "W-en",
+    "query": "waiver breakpoint",
+    "objectId": "sha256-059fd0c60bf469f815b73e2cbae5ee314f6f85c188d122c61080cf979d2e0f99",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "W-zh",
+    "query": "\"包邮\" \"临界点\"",
+    "objectId": "sha256-059fd0c60bf469f815b73e2cbae5ee314f6f85c188d122c61080cf979d2e0f99",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "F-en",
+    "query": "unpriced freight tie",
+    "objectId": "sha256-b22201504e3e1357f42ff3689dc0b31125bee07a47c59db0d4144f6bd39d97cc",
+    "supportsCard": true,
+    "terms": 3,
+    "hits": 1
+  },
+  {
+    "key": "F-zh",
+    "query": "\"运费未报\" \"同价\"",
+    "objectId": "sha256-b22201504e3e1357f42ff3689dc0b31125bee07a47c59db0d4144f6bd39d97cc",
+    "supportsCard": true,
+    "terms": 2,
+    "hits": 1
+  },
+  {
+    "key": "short",
+    "query": "翡翠 外箱",
+    "objectId": null,
+    "supportsCard": false,
+    "terms": 0,
+    "hits": 0
+  },
+  {
+    "key": "absent",
+    "query": "tangerineunicorn",
+    "objectId": null,
+    "supportsCard": false,
+    "terms": 1,
+    "hits": 0
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "carton-check-knolo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Quote-unit normalization and replayable rule selection on synthetic purchase orders",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --test test/cost.test.mjs && node page.mjs --check && node verify.mjs",
+    "verify": "node verify.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "J",
+    "slug": "jade",
+    "query": "Jade outer cartons",
+    "zh": "翡翠 外箱"
+  },
+  {
+    "id": "P",
+    "slug": "pine",
+    "query": "Pine setup charge",
+    "zh": "青松 开版费"
+  },
+  {
+    "id": "A",
+    "slug": "amber",
+    "query": "Amber delivery pending",
+    "zh": "琥珀 运费待定"
+  },
+  {
+    "id": "U",
+    "slug": "pack-units",
+    "query": "inner trays per carton",
+    "zh": "内包装 计价单位"
+  },
+  {
+    "id": "B",
+    "slug": "capacity",
+    "query": "storage ceiling minimum order",
+    "zh": "仓位上限 整箱起订"
+  },
+  {
+    "id": "W",
+    "slug": "freight-break",
+    "query": "waiver breakpoint",
+    "zh": "包邮 临界点"
+  },
+  {
+    "id": "F",
+    "slug": "unpriced",
+    "query": "unpriced freight tie",
+    "zh": "运费未报 同价"
+  }
+]

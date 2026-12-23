@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Carton Check · One more carton</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4eb;color:#19332c;font:16px/1.54 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}header,main,footer{max-width:1130px;margin:auto;padding:0 26px}.row,header,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}header{padding-top:22px;padding-bottom:17px;border-bottom:1px solid #cad1c5}.brand{display:flex;gap:12px;align-items:center;font:700 25px Georgia,serif;letter-spacing:-.8px}.brand svg{width:39px;height:39px}h1,h2,h3,p{margin:0}h1{font:normal clamp(38px,5vw,65px)/1.08 Georgia,serif;letter-spacing:-2px;text-wrap:balance}html:lang(zh) h1{font:bold clamp(32px,4vw,52px)/1.25 'Songti SC',serif;letter-spacing:0}h2{font-size:22px}h3{font-size:16px}button,select{font:inherit;border:1px solid #a9baae;border-radius:999px;background:#fffef7;color:#17382e;padding:8px 14px;cursor:pointer}button:hover,select:hover{border-color:#107054}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d88f49;outline-offset:4px}button[aria-pressed=true]{color:white;background:#174a3c;border-color:#174a3c}.caps{font:600 12px/1.6 ui-monospace,Menlo,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#306454}p{color:#496057}small{font-size:14px;color:#526960}.intro{padding:34px 0 27px}.intro p{margin-top:17px;max-width:790px;font-size:17px}.intro .caps{margin:0 0 12px}.modes{display:flex;gap:8px;flex-wrap:wrap}.modes button{font-size:15px}.layout{display:grid;grid-template-columns:minmax(230px,31%) minmax(0,1fr);gap:19px;margin-top:22px}.card{padding:24px;background:#fffef9;border-radius:18px;border:1px solid #d2dace}.control label{display:block;font-size:15px;font-weight:600;margin-bottom:21px}.control label:last-child{margin-bottom:0}.control output{font:600 24px ui-monospace,monospace}input[type=range],select{width:100%;accent-color:#15654c}input[type=range]{margin:10px 0 0;cursor:pointer}select{border-radius:9px;margin:9px 0 1px;padding:9px;font-size:15px;font-weight:450}.outcome{background:#103c32;color:#fffef7;padding:23px 24px;border-radius:15px}.outcome.ask{background:#874113}.outcome h2{font:600 28px/1.23 system-ui}.outcome p{color:#e6eee6;font-size:15px;margin-top:9px}.plan{padding:15px 1px;border-bottom:1px solid #d9dfd5}.plan:last-child{border:0}.plan b{font:600 21px/1.35 ui-monospace,monospace}.plan p,.plan small{font-size:14px}.plan strong{font-size:17px}.flag{padding:3px 8px;border-radius:6px;color:#126146;background:#e4f2df;font-size:12px;font-weight:650}.muted{color:#5a655e}.bar{display:flex;gap:3px;margin:8px 0;max-width:430px}.bar i{border-radius:3px;height:14px;background:#93b7a3;width:13px}.bar i.step{background:#dc782e}.bar i.j{background:#318265}.bar i.p{background:#44848e}.bar i.a{background:#ad804c}.sub{font-weight:650;font-variant-numeric:tabular-nums}.muted small{color:#677774}.delta{display:block;padding:9px 0 0;color:#8f440f!important;font-weight:600}#out{padding:18px 20px 8px}.lab{margin-top:21px}.lab h2{margin-bottom:7px}.lab pre{background:#142e29;color:#e1f7ed;border-radius:12px;padding:15px 17px;font:13px/1.58 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:390px;overflow-y:auto}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:19px 0}.ticket{border:1px dashed #91a69c;border-radius:12px;padding:15px;background:#f9f9f0;min-width:0}.ticket code{font:650 19px/1.65 ui-monospace,monospace;color:#133c31;display:block;margin-top:6px}.ticket p{font-size:15px}.ticket.bad{background:#fff1de;border-color:#c2874f}.ticket .s{margin-bottom:7px;font-size:13px}.ticket .s b{color:#245d49}.lab select{width:auto;max-width:100%;margin:5px 0}details{border-top:1px solid #d7dfd5;margin-top:14px;padding-top:15px}summary{cursor:pointer;font-weight:600}article{margin:10px 0 0}.notes{font-size:14px;padding-top:19px}footer{padding:24px 26px 49px;font-size:14px;color:#556b5c}a{color:#175943;font-weight:600}code{overflow-wrap:anywhere}#identity{overflow-wrap:anywhere}#labLink{font-size:14px}#view{margin-top:19px}.close{font:15px/1.5 ui-monospace,monospace;display:inline-block;margin:7px 0 0}#cardtext{background:#f1f3ec;color:#213a32}.unit{font-size:13px}.helper{margin-bottom:23px;font-size:14px}#numbers{font-variant-numeric:tabular-nums}
+@media(max-width:790px){.layout{grid-template-columns:1fr}.control{display:grid;grid-template-columns:1fr 1fr;gap:12px}.control .caps,.control .helper,.control label:last-child{grid-column:1/-1}.control label,.helper{margin:0}.control .row{gap:7px}.lab{padding:19px}.intro{padding:24px 0}.modes button{flex:1;font-size:14px;line-height:1.4;padding:9px 7px;border-radius:12px}}@media(max-width:560px){main,header,footer{padding-left:15px;padding-right:15px}header{padding-top:15px}#labLink{display:none}.brand{font-size:21px}.intro p{font-size:16px}h1{font-size:39px;letter-spacing:-1.3px}.control,.lab{padding:16px}.compare{grid-template-columns:100%}.outcome{padding:17px}.outcome h2{font-size:22px}#out{padding:11px 12px}.layout{gap:12px}.modes{gap:6px}.plan b{font-size:18px}.control label{font-size:14px}#lang{font-size:14px}.row{gap:6px}.ticket code{font-size:17px}}
+.layout,.control,.control label,.control label input,.control select,.layout>*,.modes button,.lab,.lab select{min-width:0;max-width:100%}.plan b,.outcome h2{overflow-wrap:anywhere}@media(max-width:790px){.layout{grid-template-columns:minmax(0,1fr)}.control{grid-template-columns:repeat(2,minmax(0,1fr))}.control input[type=range]{width:100%;margin-inline:0}.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.lab select{width:100%}}
+</style></head>
+<body><header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 10 20 1l18 9-18 9Z" fill="#f09239"/><path d="M2 13l17 9v17L2 30Z" fill="#27775a"/><path d="M21 22l17-9v17l-17 9Z" fill="#143d31"/><path d="M11 6l17 9" stroke="#fff1cd" stroke-width="4"/></svg>Carton Check</div><div class="row"><a href="#lab" id="labLink"></a><button id="lang" type="button">中文</button></div></header>
+<main><section class="intro"><div class="caps" id="strap"></div><h1 id="title"></h1><p id="deck"></p></section>
+<nav class="modes" id="modes"></nav>
+<div class="layout">
+<section class="control card"><span class="caps" id="warn"></span><p class="helper" id="brief"></p>
+<label><span class="row"><span id="nt"></span><output id="nv" for="n"></output></span><input type="range" min="181" max="325" value="241" id="n"></label>
+<label><span class="row"><span id="ct"></span><output id="cv" for="c"></output></span><input type="range" min="241" max="355" value="288" id="c"></label>
+<label><span id="at"></span><select id="a"></select></label></section>
+<section class="card" id="out"><div id="status" class="outcome" role="status" aria-live="polite"></div><div id="numbers"></div></section></div>
+<section id="lab" class="lab card"><p class="caps" id="stamp"></p><h2 id="why"></h2><p id="guide"></p>
+<div class="compare" id="compare"></div><p id="lesson"></p>
+<details><summary id="cardsTitle"></summary><label><span id="cardLabel"></span> <select id="source"></select></label><pre id="cardtext"></pre></details>
+<details><summary id="snapshot"></summary><p id="identity"></p><select id="proof" aria-label="Receipt"></select><pre id="trace"></pre></details>
+<p class="notes" id="boundary"></p></section></main>
+<footer><span id="finish"></span><a href="https://github.com/HiveForensics-AI/knolo-core/issues/294" target="_blank" rel="noopener noreferrer">Knolo #294 ↗</a></footer>
+<script>'use strict'
+// Carton Check • all amounts in integer fen. Pure functions also run in review.html.
+function ensure(ok, reason) {
+  if (!ok) throw new Error(reason)
+}
+function count(n, name, zero = false) {
+  ensure(Number.isSafeInteger(n) && n >= (zero ? 0 : 1) && n <= 1000000, name)
+  return n
+}
+function shape(row, fields) {
+  ensure(row && Object.keys(row).sort().join('|') === fields.split(' ').sort().join('|'), 'Unexpected or missing inputs')
+}
+function readCard(text) {
+  const lines = text.split(/\r?\n/).filter(l => l.startsWith('CC1 '))
+  ensure(lines.length === 1, 'Expected one CC1 record')
+  return JSON.parse(lines[0].slice(4))
+}
+function catalog(rows) {
+  const map = new Map(rows.map(x => [x.id, x]))
+  ensure(map.size === rows.length && [...map.keys()].sort().join(',') === 'A,B,F,J,P,U,W', 'Card set')
+  function check(id, fields) {
+    const r = map.get(id)
+    shape(r, ['id', ...Object.keys(fields)].join(' '))
+    for (const [key, value] of Object.entries(fields)) ensure(r[key] === value, 'Unsupported policy ' + id)
+  }
+  check('U',{type:'units',ctn:'CTN',each:'EA',currency:'CNY',sku:'P7',to:'D1',tax:'included'})
+  check('B',{type:'capacity',split:false,allowPartial:false,capInclusive:true})
+  check('W',{type:'waiver',threshold:'inclusive',setup:'per-order',cost:'total'})
+  check('F',{type:'unpriced',minFee:0,holdOnTie:true})
+  const offers = ['J','P','A'].map(k => map.get(k))
+  offers.forEach(v => validate(v, map.get('U')))
+  return offers
+}
+function validate(v, scope) {
+  shape(v, 'id vendor sku currency tax to unit basis trays pieces min setup freight waiveAt')
+  ensure(typeof v.vendor === 'string' && /^[A-Za-z]{1,28}$/.test(v.vendor), 'Vendor label')
+  for (const k of ['sku','currency','to','tax']) ensure(v[k] === scope[k], 'Check ' + k)
+  ensure([scope.ctn,scope.each].includes(v.basis), 'Billing unit')
+  for (const k of ['unit','trays','pieces','min']) count(v[k],k)
+  count(v.setup,'setup',true)
+  if (v.waiveAt !== null) {
+    count(v.waiveAt,'waiveAt')
+    ensure(v.freight !== null, 'Unpriced fee must be flat')
+  }
+  if (v.freight !== null) count(v.freight,'freight',true)
+}
+const scope = {sku:'P7',currency:'CNY',tax:'included',to:'D1',ctn:'CTN',each:'EA'}
+// Between price discontinuities the cost strictly increases with the carton count.
+function plan(v, need, cap) {
+  validate(v, scope)
+  count(need,'demand'); count(cap,'capacity')
+  ensure(cap >= need, 'Demand exceeds capacity')
+  const size = v.trays * v.pieces
+  const first = Math.max(v.min, Math.ceil(need / size))
+  const last = Math.floor(cap / size)
+  const base = {id:v.id, vendor:v.vendor, first, last, size}
+  if (first > last) return {...base, unavailable:true, choices:[]}
+  const counts = [first]
+  if (v.waiveAt !== null && first < v.waiveAt && v.waiveAt <= last) counts.push(v.waiveAt)
+  const choices = counts.map(n => {
+    const qty = n * size, goods = v.unit * (v.basis === 'EA' ? qty : n)
+    const delivery = v.waiveAt !== null && n >= v.waiveAt ? 0 : v.freight
+    const subtotal = goods + v.setup, floor = subtotal + (delivery ?? 0)
+    return {cartons:n, qty, spare:qty - need, goods, setup:v.setup, delivery, floor,
+      total: delivery === null ? null : floor}
+  })
+  const best = choices.reduce((a,b) => b.floor < a.floor ? b : a)
+  return {...base, choices, best}
+}
+function decide(offers, need, cap) {
+  ensure(Array.isArray(offers) && offers.length > 0, 'No quotes')
+  ensure(new Set(offers.map(v => v.id)).size === offers.length, 'Duplicate quote')
+  const plans = offers.map(v => plan(v,need,cap))
+  const usable = plans.filter(p => p.best)
+  const known = usable.filter(p => p.best.total !== null)
+  const lead = known.length ? Math.min(...known.map(p => p.best.total)) : null
+  const confirmed = known.filter(p => p.best.total === lead).map(p => p.id).sort()
+  const questions = usable.filter(p => p.best.total === null && (lead === null || p.best.floor <= lead))
+    .map(p => ({id:p.id, breakEven:lead === null ? null : lead - p.best.floor}))
+    .sort((a,b) => a.id.localeCompare(b.id))
+  const status = !usable.length ? 'NO_FIT' : questions.length ? 'ASK' : confirmed.length > 1 ? 'TIE' : 'PICK'
+  return {need, cap, status, lead, confirmed, questions, winners:questions.length ? [] : confirmed, plans}
+}
+function runCase(rows, need=241, cap=288, amber='skip') {
+  const offers = catalog(rows)
+  if (amber === 'skip') offers.pop()
+  else if (amber !== null) offers[2] = {...offers[2], freight:count(amber,'confirmed fee',true)}
+  return decide(offers, need, cap)
+}
+const scenarios = [
+  {name:'narrow', need:241, cap:264, amber:'skip', outcome:['PICK','P',57000]},
+  {name:'one-short',need:241, cap:287, amber:'skip', outcome:['PICK','P',57000]},
+  {name:'room', need:241, cap:288, amber:'skip', outcome:['PICK','J',56400]},
+  {name:'pending',need:241, cap:288, amber:null, outcome:['ASK','',56400]},
+  {name:'below', need:241, cap:288, amber:2319, outcome:['PICK','A',56399]},
+  {name:'match', need:241, cap:288, amber:2320, outcome:['TIE','A,J',56400]},
+  {name:'above', need:241, cap:288, amber:2321, outcome:['PICK','J',56400]},
+  {name:'no-fit',need:241,cap:249,amber:null,outcome:['NO_FIT','',null]},
+  {name:'no-need-to-ask',need:281,cap:300,amber:null,outcome:['PICK','J',56400]},
+]
+function summarize(rows) {
+  return scenarios.map(({name,need,cap,amber,outcome}) => {
+    const r=runCase(rows,need,cap,amber)
+    const actual=[r.status,r.winners.join(','),r.lead]
+    ensure(JSON.stringify(actual)===JSON.stringify(outcome),'Unexpected result in '+name)
+    return {name,need,cap,amber,status:r.status,winners:r.winners,confirmedBestFen:r.lead,ask:r.questions}
+  })
+}
+
+const D={"cards":[{"id":"J","slug":"jade","query":"Jade outer cartons","zh":"翡翠 外箱","body":"# Jade • outer cartons / 翡翠外箱报价\n\nSynthetic offer J. Each sealed outer carton holds two trays of twelve pens each. Jade bills 47.00 CNY per outer carton. Minimum eight cartons. One flat freight charge of 70.00 CNY is waived at twelve cartons or more. No setup fee.\n\n虚构报价。每外箱 2 盘，每盘 12 支。每外箱 47 元，8 箱起，整单运费 70 元，满 12 箱免运费。无开版费。\n\nFictional P7 pen • destination D1 • tax included • all money below in integer CNY fen.\n\n检索词 · 翡翠 / 外箱\n\nCC1 {\"id\":\"J\",\"sku\":\"P7\",\"currency\":\"CNY\",\"to\":\"D1\",\"tax\":\"included\",\"vendor\":\"Jade\",\"basis\":\"CTN\",\"unit\":4700,\"trays\":2,\"pieces\":12,\"min\":8,\"setup\":0,\"freight\":7000,\"waiveAt\":12}"},{"id":"P","slug":"pine","query":"Pine setup charge","zh":"青松 开版费","body":"# Pine • setup charge / 青松开版费\n\nSynthetic offer P. Pine sells sealed cartons of ten pens, one tray per carton, billed at 2.20 CNY per pen. Minimum twenty cartons. The setup charge is 20.00 CNY once per order. Freight is included at all quantities.\n\n虚构报价。每箱一盘，每盘 10 支，每支 2.20 元，20 箱起。每单开版费 20 元，已含运费。\n\nFictional P7 pen • destination D1 • tax included • all money below in integer CNY fen.\n\n检索词 · 青松 / 开版费\n\nCC1 {\"id\":\"P\",\"sku\":\"P7\",\"currency\":\"CNY\",\"to\":\"D1\",\"tax\":\"included\",\"vendor\":\"Pine\",\"basis\":\"EA\",\"unit\":220,\"trays\":1,\"pieces\":10,\"min\":20,\"setup\":2000,\"freight\":0,\"waiveAt\":null}"},{"id":"A","slug":"amber","query":"Amber delivery pending","zh":"琥珀 运费待定","body":"# Amber • delivery pending / 琥珀运费待定\n\nSynthetic offer A. Two trays of ten pens per sealed carton. Amber bills 2.08 CNY per pen. Minimum ten cartons. No setup fee. A single nonnegative flat freight amount is pending and does not vary with carton count. Ask the supplier to confirm it in writing.\n\n虚构报价。每箱 2 盘，每盘 10 支，每支 2.08 元，10 箱起。无开版费，整单固定运费待确认，任何箱数均为同一运价。\n\nFictional P7 pen • destination D1 • tax included • all money below in integer CNY fen.\n\n检索词 · 琥珀 / 运费待定\n\nCC1 {\"id\":\"A\",\"sku\":\"P7\",\"currency\":\"CNY\",\"to\":\"D1\",\"tax\":\"included\",\"vendor\":\"Amber\",\"basis\":\"EA\",\"unit\":208,\"trays\":2,\"pieces\":10,\"min\":10,\"setup\":0,\"freight\":null,\"waiveAt\":null}"},{"id":"U","slug":"pack-units","query":"inner trays per carton","zh":"内包装 计价单位","body":"# Inner trays and billing units / 内包装与计价单位\n\nConvert all quantities to pens. Multiply the number of inner trays by the pens per tray. A CTN line bills one outer carton. An EA line bills every delivered pen, including spares. The buyer wants identical SKU, destination, tax treatment and CNY throughout. If those or the billing unit are missing or contradictory, ask before comparing.\n\n先核同一货号、目的地和含税口径，再读计价单位。内包装不能当作外箱。按支报价时，随整箱多买的支数也要付费。\n\n检索词 · 内包装 / 计价单位\n\nCC1 {\"id\":\"U\",\"type\":\"units\",\"ctn\":\"CTN\",\"each\":\"EA\",\"currency\":\"CNY\",\"sku\":\"P7\",\"to\":\"D1\",\"tax\":\"included\"}"},{"id":"B","slug":"capacity","query":"storage ceiling minimum order","zh":"仓位上限 整箱起订","body":"# Storage ceiling and minimum order / 仓位上限与整箱起订\n\nOne vendor fills the whole order. The lower bound is the greater of minimum order cartons and demand divided by pieces per carton rounded up. The upper bound is the storage ceiling divided by pieces per carton rounded down. Both endpoints count. If lower exceeds upper, exclude this vendor. Never add an unapproved extra carton.\n\n不混单，不拆箱。最低箱数取满足需求和起订量的较大者，最高箱数按仓位上限向下取整。上下界均可取。超过上限的方案即使便宜也不可选。\n\n检索词 · 仓位上限 / 整箱起订\n\nCC1 {\"id\":\"B\",\"type\":\"capacity\",\"split\":false,\"allowPartial\":false,\"capInclusive\":true}"},{"id":"W","slug":"freight-break","query":"waiver breakpoint","zh":"包邮 临界点","body":"# The waiver breakpoint / 包邮临界点\n\nCompare the first feasible carton count with a reachable freight waiver breakpoint. Goods cost increases strictly between these points. Charge setup once and shipping once per order. At the exact waiver count shipping is zero. Compare total cash due, then prefer fewer units within a vendor. This shortcut assumes one flat freight amount and a single waiver, no volume discounts or split shipments.\n\n比较最少可买箱数和仓位允许的包邮临界点。达到门槛当箱就免运费。开版、运费只各计一次。同一商家同价优先少买。仅适用于一次运费门槛、固定单价、不拆单的报价。\n\n检索词 · 包邮 / 临界点\n\nCC1 {\"id\":\"W\",\"type\":\"waiver\",\"threshold\":\"inclusive\",\"setup\":\"per-order\",\"cost\":\"total\"}"},{"id":"F","slug":"unpriced","query":"unpriced freight tie","zh":"运费未报 同价","body":"# An unpriced shipment can still matter / 运费未报与同价\n\nUnpriced freight is not free. Use zero only as a lower bound. If a pending total might beat or tie the best confirmed total, hold the choice. Request only the missing amount and state the break-even fee in fen. A higher lower bound cannot change the winner. When several vendors tie, report all. Do not auto-order. A verified retrieval does not prove a supplier quote.\n\n运费未报时，只能把零当作下界。可能更便宜或同价就暂停选择，列出打平运费并询问。若下界已经更贵，则无需等待。多家同价并列，不自动下单。检索记录不证明真实报价。\n\n检索词 · 运费未报 / 同价\n\nCC1 {\"id\":\"F\",\"type\":\"unpriced\",\"minFee\":0,\"holdOnTie\":true}"}],"rows":[{"id":"J","sku":"P7","currency":"CNY","to":"D1","tax":"included","vendor":"Jade","basis":"CTN","unit":4700,"trays":2,"pieces":12,"min":8,"setup":0,"freight":7000,"waiveAt":12},{"id":"P","sku":"P7","currency":"CNY","to":"D1","tax":"included","vendor":"Pine","basis":"EA","unit":220,"trays":1,"pieces":10,"min":20,"setup":2000,"freight":0,"waiveAt":null},{"id":"A","sku":"P7","currency":"CNY","to":"D1","tax":"included","vendor":"Amber","basis":"EA","unit":208,"trays":2,"pieces":10,"min":10,"setup":0,"freight":null,"waiveAt":null},{"id":"U","type":"units","ctn":"CTN","each":"EA","currency":"CNY","sku":"P7","to":"D1","tax":"included"},{"id":"B","type":"capacity","split":false,"allowPartial":false,"capInclusive":true},{"id":"W","type":"waiver","threshold":"inclusive","setup":"per-order","cost":"total"},{"id":"F","type":"unpriced","minFee":0,"holdOnTie":true}],"pin":{"sha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","builtAt":"2026-12-18T12:11:44.805Z","sourceDigest":"2b6a758ab2a6e3884329969d5f3b716037a76facfd0003093e76589edb8da38c"},"proof":[{"key":"J-en","query":"Jade outer cartons","objectId":"sha256-a56c3ebd3609e4e5fb892199358985c1e575cb6a8cc0580d59abde00611ddaf6","supportsCard":true,"terms":3,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_ea3da7ccc6a44c8985ac79b2","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-23f5152fa7eef11c91499daab2de0457309da3e08e6dc10a3577d25064e52523","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"J-zh","query":"\"翡翠\" \"外箱\"","objectId":"sha256-a56c3ebd3609e4e5fb892199358985c1e575cb6a8cc0580d59abde00611ddaf6","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_2cb271fda9634fcda7464727","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-af0977d886038109564248e5396db437e3c7cccedea0fb866bd5befd7dc60dc0","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"P-en","query":"Pine setup charge","objectId":"sha256-b48e956f3198d9822ad0e1f45acadef5976acbaa70ed8dd3aa7805a5e57efb2f","supportsCard":true,"terms":3,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_eac67f105ead4a42816590f6","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-439b7edc9c7c6362ef8697413da2905d3f226a2a78e86cd3c3033d699a7534a9","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"P-zh","query":"\"青松\" \"开版费\"","objectId":"sha256-b48e956f3198d9822ad0e1f45acadef5976acbaa70ed8dd3aa7805a5e57efb2f","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_2bcf21d5507d413bb682bb62","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-b7c2fb43938f72cc7fa45a0b0c51725a415a780209d308886b1c2e486076bfa2","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"A-en","query":"Amber delivery pending","objectId":"sha256-a450e1c12c4e2acc118632d1ade6d9126a25867443bc446160ec52a9193f9ec8","supportsCard":true,"terms":3,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_ca00ffabc8db4b9eae197e40","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-2a679dec0b64c98bed43446ab532d9844b044e068c68651b8e5146bad2dcaab4","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"A-zh","query":"\"琥珀\" \"运费待定\"","objectId":"sha256-a450e1c12c4e2acc118632d1ade6d9126a25867443bc446160ec52a9193f9ec8","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_1c7767d39f3244829daaf2fd","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-73df2e8c3af7659c9e0af0c80632094041701b95c636e6d75e3b01147889d323","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"U-en","query":"inner trays per carton","objectId":"sha256-9ab0dec54b8746fcfb2ae543c956631685dd1e541e0c110ae87684c7643deec4","supportsCard":true,"terms":4,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_42e2e0f20fe24fd0bc8375e3","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-51fe47f0fe61ed15f8a3b32564aeb15a3819dabe62f0afa891135bee63ee1d2b","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"U-zh","query":"\"内包装\" \"计价单位\"","objectId":"sha256-9ab0dec54b8746fcfb2ae543c956631685dd1e541e0c110ae87684c7643deec4","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_f26d14f7353b4a748ea603f1","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-3450721baa14440a9234fd278157dd37a01ee4c923b957babfdfc8367b12e849","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"B-en","query":"storage ceiling minimum order","objectId":"sha256-8cbdcaf999f60e94676329e79a8909a567d2bb6ba7d8be913fffcc72c09ed5b7","supportsCard":true,"terms":4,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_8bf0cd60f31748d1b5214fc4","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-f56c013094cd7e7790776ee973e306df3bcd1d3101e75b8dd2d2a699e0d4891b","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"B-zh","query":"\"仓位上限\" \"整箱起订\"","objectId":"sha256-8cbdcaf999f60e94676329e79a8909a567d2bb6ba7d8be913fffcc72c09ed5b7","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_5f71b9c804274c458cd30729","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-4876d8798b9f3cb8ad8e58cce9b65644126fcd2b80499bc6c7462f9aadc942e7","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"W-en","query":"waiver breakpoint","objectId":"sha256-059fd0c60bf469f815b73e2cbae5ee314f6f85c188d122c61080cf979d2e0f99","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_7cccfd236db945e7b92838d2","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-bfddacf24da648c12ea105fde606aa3f27c2fad6f933de09a61b2defae2f9177","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"W-zh","query":"\"包邮\" \"临界点\"","objectId":"sha256-059fd0c60bf469f815b73e2cbae5ee314f6f85c188d122c61080cf979d2e0f99","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_8d232dc1893a4b6f886ffd64","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-7ce69177ee3c73c5391791379fc943ff5a2ea1d33a1c1c76efec1658ac5b88d1","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"F-en","query":"unpriced freight tie","objectId":"sha256-b22201504e3e1357f42ff3689dc0b31125bee07a47c59db0d4144f6bd39d97cc","supportsCard":true,"terms":3,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_1609be7ad5694b5ea4706214","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-3284650d9f56359cc5a974dbf1682f09867cd9b85ffefced8969de37e5ccc0be","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"F-zh","query":"\"运费未报\" \"同价\"","objectId":"sha256-b22201504e3e1357f42ff3689dc0b31125bee07a47c59db0d4144f6bd39d97cc","supportsCard":true,"terms":2,"hits":1,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_2466b8cc0b2e4b2288ab7191","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-8936eab9398b31f993bf10cd9438be5679bd8ebe6522a32caa86ef8df4fd6544","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"short","query":"翡翠 外箱","objectId":null,"supportsCard":false,"terms":0,"hits":0,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_7c87b3fe79294bd89885629c","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-7a8415eeaaddf2366af5a5b6019657e36abf179bb1088182ccfef97de10c1a69","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}},{"key":"absent","query":"tangerineunicorn","objectId":null,"supportsCard":false,"terms":1,"hits":0,"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_c0e25a8bd991423997b9bbf5","byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-ebac6a03bdb451ef89ae934d758108cb10195698998c4c9469e11d1656b674e4","pack":{"byteSha256":"4f40c447e16ef379b6f5128539e8c0c0c5d3b4d8eebb6e27cd4fc3819470efc6","stateRoot":"sha256-299e1b679b8c07fb957711a87abfdfa1b4d5184d1dc7af60dcdcc47cbef3016f"}}}]}
+ const el=id=>document.getElementById(id), text=(id,t)=>el(id).textContent=t
+let zh=location.hash==='#zh'||new URLSearchParams(location.search).get('lang')==='zh'
+const T=(a,b)=>zh?b:a
+const money=f=>'¥'+(f/100).toFixed(2)
+const names={J:['Jade','翡翠'],P:['Pine','青松'],A:['Amber','琥珀']}
+const nameFor=id=>T(...names[id])
+const samples=[
+ [241,287,'skip','1 · Tight fit','1 · 最多 287 支'],
+ [241,288,'skip','2 · One more slot','2 · 多放一支'],
+ [241,288,'unknown','3 · Unknown freight','3 · 运费待定'],
+ [241,288,'2320','4 · Tie at ¥23.20','4 · 同价临界点']
+]
+const fees=[['skip','Leave Amber out','先看两家'],['unknown','Awaiting a price','运费待确认'],['0','¥0.00 · confirmed','¥0.00 · 已确认包邮'],['2319','¥23.19','¥23.19'],['2320','¥23.20','¥23.20'],['2321','¥23.21','¥23.21']]
+const inputs=()=>[+el('n').value,+el('c').value,el('a').value]
+const options=(id,rows,current)=>{el(id).replaceChildren(...rows.map(([k,v])=>new Option(v,k)));if(current!==undefined)el(id).value=current}
+function setValues(n,c,a){
+  el('n').value=n;el('c').min=n;el('c').value=c;el('a').value=a;draw()
+}
+function draw(){
+  const [n,c,a]=inputs()
+  text('nv',n);text('cv',c)
+  const d=runCase(D.rows,n,c,a==='skip'?a:a==='unknown'?null:+a)
+  ;[...el('modes').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(samples[i][0]===n&&samples[i][1]===c&&samples[i][2]===a)))
+  const j=d.plans[0],p=d.plans[1],winner=d.plans.find(plan=>d.winners.includes(plan.id))
+  const chosen=d.winners.map(nameFor).join(' + ')
+  let label,explain
+  if(d.status==='ASK'){
+    label=T('Ask Amber for freight','先问琥珀的运费')
+    const point=d.questions[0].breakEven
+    explain=point===null?T('No complete feasible offer yet. Request a delivered total.','能装下的方案都缺少总价，需要确认含运费金额。'):
+      T('The confirmed low is '+money(d.lead)+'. At '+money(point)+' in shipping, Amber ties. Below it, Amber wins.','已确认的最低总额是 '+money(d.lead)+'。琥珀的运费为 '+money(point)+' 时打平，低于该值时更便宜。')
+  }else if(d.status==='TIE'){
+    label=T('Tie','并列')+' · '+chosen+' · '+money(d.lead)
+    explain=T('Keep both offers. A price comparison alone cannot decide.','两家总价相同，保留两个选择。')
+  }else if(d.status==='NO_FIT'){
+    label=T('No full cartons fit','没有整箱方案能放下')
+    explain=T('Confirm more space or request different pack sizes.','请先确认可用仓位，或询问是否能换包装规格。')
+  }else{
+    const v=winner.best
+    label=chosen+' · '+money(d.lead)
+    explain=T(v.cartons+' cartons, '+v.qty+' pens, '+v.spare+' spare. ',v.cartons+' 箱，共 '+v.qty+' 支，多备 '+v.spare+' 支。')
+    if(winner.id==='J'&&j.choices.length===2&&j.best===j.choices[1]){
+      const amount=money(j.choices[0].total-j.best.total)
+      explain+=T('Reaching the free-shipping threshold saves '+amount+' on the Jade order.','跨过包邮门槛，同一家就能省 '+amount+'。')
+    }else if(j.last===11&&n<=264)explain+=T('Jade needs space for 288 pens to waive shipping.','翡翠满 12 箱才包邮，至少需要 288 支的空间。')
+    if(a==='unknown'&&d.plans[2].best)explain+=T(' Amber would cost more even with free shipping.','即便琥珀包邮也更贵。')
+  }
+  const outcome=el('status')
+  outcome.classList.toggle('ask',['ASK','NO_FIT'].includes(d.status))
+  outcome.dataset.status=d.status
+  outcome.replaceChildren(...[label,explain].map((v,i)=>{let h=document.createElement(i?'p':'h2');h.textContent=v;return h}))
+  el('numbers').innerHTML=d.plans.map(plan=>{
+    const b=plan.best,v=D.rows.find(x=>x.id===plan.id)
+    const cap=T('Maximum '+plan.last+' cartons. Needs '+plan.first+'.','至多放 '+plan.last+' 箱，至少需要 '+plan.first+' 箱。')
+    const tag=d.winners.includes(plan.id)?'<span class="flag">'+T('Lowest total','最低总额')+'</span>':''
+    const basis=money(v.unit)+T(v.basis==='CTN'?' / carton':' / pen',v.basis==='CTN'?' / 箱':' / 支')
+    const unit=T(plan.size+' per carton','每箱 '+plan.size+' 支')
+    const head='<div class="row"><strong>'+nameFor(plan.id)+' '+tag+'</strong><b>'+(b?(b.total===null?'≥ ':'')+money(b.floor):T('No fit','放不下'))+'</b></div>'
+    if(!b)return '<div class="plan muted">'+head+'<p>'+cap+'</p></div>'
+    const boxes=Array.from({length:b.cartons},(_,i)=>'<i class="'+(i>=plan.first?'step':plan.id.toLowerCase())+'"></i>').join('')
+    return '<div class="plan">'+head+'<p>'+basis+' · '+unit+' · '+T(b.cartons+' cartons',b.cartons+' 箱')+'</p><div aria-hidden="true" class="bar">'+boxes+'</div><p class="sub">'+
+      T('Goods ','货款 ')+money(b.goods)+' + '+T('setup ','开版 ')+money(b.setup)+' + '+T('freight ','运费 ')+(b.delivery===null?'?':money(b.delivery))+'</p>'+
+      (plan.choices.length>1?'<small class="delta">'+plan.choices.map(x=>T(x.cartons+' cartons ',x.cartons+' 箱 ')+money(x.total)).join(' → ')+'</small>':'')+'</div>'
+  }).join('')
+}
+function showProof(){
+  const row=D.proof.find(p=>p.key===el('proof').value)
+  text('trace',JSON.stringify(row,null,2))
+}
+function showCard(){text('cardtext',D.cards.find(c=>c.id===el('source').value).body)}
+function display(){
+  document.documentElement.lang=zh?'zh-CN':'en'
+  text('lang',T('中文','English'))
+  text('labLink',T('Check the evidence ↓','核对依据 ↓'))
+  text('strap',T('01  /  Order simulation','01  /  模拟订单'))
+  text('title',T('Buy one more carton. Pay ¥23 less.','多买一箱，反而省了 23 元'))
+  text('deck',T('You need 241 pens. Jade charges ¥70 for delivery until the twelfth carton. Switch the storage limit from 287 to 288 and see why a different supplier wins.','要买 241 支笔。翡翠每箱装 24 支，运费 70 元，满 12 箱包邮。把仓位从 287 支调到 288 支，看看哪家的总价更低。'))
+  text('warn',T('Fictional quotes','报价均为虚构'))
+  text('brief',T('One SKU, one destination, tax included. Whole cartons only. Pick a single supplier.','同一货号、同一地点、均含税。整箱起订，只选一家。'))
+  text('nt',T('Pens needed','需求量'));text('ct',T('Storage limit','最多能放'))
+  text('at',T('Amber shipping','第三家 · 琥珀运费'))
+  const fee=el('a').value||'skip'
+  options('a',fees.map(([v,a,b])=>[v,T(a,b)]),fee)
+  el('modes').replaceChildren(...samples.map(([n,c,a,en,cn])=>{let b=document.createElement('button');b.textContent=T(en,cn);b.onclick=()=>setValues(n,c,a);return b}))
+  text('stamp',T('02  /  Replayed searches','02  /  查询回放'))
+  text('why',T('A verified search can miss the quote.','验证通过，也可能漏掉一份报价。'))
+  text('guide',T('Same image, same Chinese words. The pinned tools drop unquoted two-character terms. Try comparing the stored receipts.','同一份资料、同样的中文词。这个版本的工具会忽略没有加引号的两个字的搜索词。下面是两次实际查询。'))
+  el('compare').replaceChildren(...['short','J-zh'].map((id,i)=>{
+    const item=D.proof.find(q=>q.key===id),card=document.createElement('div');card.className='ticket'+(i?'':' bad')
+    const tag=document.createElement('small');tag.textContent=i?T('Quoted terms','分别加引号'):T('Raw query','直接搜')
+    const code=document.createElement('code');code.textContent=item.query
+    const stats=document.createElement('p');stats.textContent=T(item.terms+' terms · '+item.hits+' hits',item.terms+' 个检索词 · '+item.hits+' 条结果')
+    const ok=document.createElement('p');ok.className='s'
+    ok.textContent=(item.verify.ok?'✓ '+T('Replay verified','回放验证通过'):'?')+' · '+(item.supportsCard?T('Jade found','找到翡翠'):T('No quote','无报价依据'))
+    const btn=document.createElement('button');btn.textContent=T('View receipt','查看回执')
+    btn.onclick=()=>{el('snapshot').parentNode.open=true;el('proof').value=id;showProof();el('snapshot').scrollIntoView({block:'start'})}
+    card.append(tag,code,stats,ok,btn);return card
+  }))
+  text('lesson',T('The receiver requires a full match and reads the correct object before doing arithmetic. A separate exhaustive test covers 210,525 supplier and capacity combinations.','计算前要求全部词命中，并核对原文和资料编号。另用逐箱枚举法独立检查了 210,525 种商家、需求量与仓位组合。'))
+  text('cardsTitle',T('Read all seven bilingual source cards','阅读 7 张双语原始资料'))
+  text('cardLabel',T('Source','资料'))
+  options('source',D.cards.map(c=>[c.id,zh?c.zh:c.query]),el('source').value||'J');showCard()
+  text('snapshot',T('Inspect the 16 saved verification and citation results','检查 16 组留存的验证与引用结果'))
+  text('identity','SHA-256  '+D.pin.sha256)
+  options('proof',D.proof.map(c=>[c.key,c.key+' · '+c.query]),el('proof').value||'J-zh');showProof()
+  text('boundary',T('This page reads local snapshots. It runs no CLI verification. Use node verify.mjs for a fresh replay. The receipts cover retrieval only. Costs and scenarios are evaluated separately.','本页读取保存的证据。运行 node verify.mjs 可以重新回放。回执只验证查询过程，成本计算另行测试，不代表真实采购报价。'))
+  text('finish',T('Offline demo · AI-assisted · No orders or payments','离线演示 · AI 辅助制作 · 无实际订单或付款'))
+  draw()
+}
+el('n').oninput=()=>{el('c').min=el('n').value;draw()};el('c').oninput=draw;el('a').onchange=draw
+el('source').onchange=showCard;el('proof').onchange=showProof
+el('lang').onclick=()=>{zh=!zh;display()};display()
+
+</script></body></html>
